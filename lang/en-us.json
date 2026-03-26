@@ -4,5 +4,86 @@
   "navbar_segments": "SEGMENTS",
   "navbar_customers": "CUSTOMERS",
   "navbar_partner_portal": "Partner Portal",
-  "float_btn_contact_us": "Contact us"
+  "float_btn_contact_us": "Contact us",
+  "home_carousel_main_section_1": "Intelligence and productivity to your business",
+  "learn_more_about_cs": "Learn more about CS",
+  "home_carousel_main_section_2": "Integrated solutions for all sectors",
+  "explore_our_solutions": "Explore our solutions",
+  "home_carousel_main_section_3": "Turning numbers into real results",
+  "check_out_our_success_stories": "Check out our success stories",
+  "home_innovation_title": "Innovation that drive your business",
+  "innovation": "Innovation",
+  "that_drive_your_business": "that drive your business",
+  "innovation_text_part_0": "The",
+  "cs_compusoftware": "CS CompuSoftware",
+  "innovation_text_part_1": "is driven by innovation in every project.",
+  "innovation_text_part_2_1": "We develop",
+  "innovation_text_part_2_2": "technologics solutions that transforms business management",
+  "innovation_text_part_2_3": "simplifying processes, increasing efficiency, and maximize results.",
+
+  "innovation_text_part_3_1": "With experience in different sectors and company sizes, our tools combine",
+  "robustness": "robustness",
+  "security": "security",
+  "and": "and",
+  "flexibility": "flexibility",
+  "innovation_text_part_3_2": "adapting to the needs of each client",
+  "innovation_text_part_4": "Transforming challenges into opportunities and technology into performance",
+
+  "find_out_more": "Saiba mais",
+
+  "integrated_solutions": "integrated solutions",
+  "for_all_sectors": "for all sectors",
+  
+  "integrated_solutions_text_part_1_0": "The",
+  "cs_erp": "CS ERP",
+  "integrated_solutions_text_part_1_1": "it is a complete and integrated platform that centralizes business management",
+  
+  "integrated_solutions_text_part_2_0": "With",
+  "integrated_solutions_text_part_2_1": "fully connected applications 100% and automation resources and artificial intelligence capabilities,",
+  "integrated_solutions_text_part_2_2": "our solutions offer agility, precision and efficiency in decision making",
+
+  "integrated_solutions_text_part_3_1": "Developed with cutting-edge technology, they guarantee",
+  "integrated_solutions_text_part_3_2": "security, scalability and an agile and reliable user experience,",
+  "integrated_solutions_text_part_3_3": "ready for the challenges of the market",
+
+  "discover_our_solutions": "Discover our solutions",
+
+  "management_title_part_1_1": "Intelligent management for",
+  "management_title_part_1_2": "all sectors",
+
+  "management_subtitle": "We have worked in over 18 different sectors, covering everything from the field to the industry",
+
+  "management_agro": "Agro",
+  "management_automotive": "Automotive",
+  "management_financial": "Financial",
+  "management_supplier": "Supplier Management",
+  "management_industrie": "Industrie",
+  "management_human_resources": "Human Resources",
+  "explore_all_sectors": "Explore all sectors",
+  
+  "technology_1_title": "4,2% of Brazilian GDP",
+  "technology_1_subtitle": "Transactions handled by companies using the CS ERP system, totaling R$ 463 billion",
+
+  "technology_2_title": "15% of ethanol production",
+  "technology_2_subtitle": "In addition to managing 10% of sugarcane production and 8% of egg production in Brazil through our ERP system",
+
+  "technology_3_title": "20% of the plants in operation",
+  "technology_3_subtitle": "In Brazil, these plants use the CS ERP system to support operations and optimize processes",
+
+  "technology_4_title": "Artificial intelligence",
+  "technology_4_subtitle": "AI resources applied to optimize processes and support strategic decisions",
+
+  "companies_title": "Companies that trust our technology",
+  "companies_subtitle": "We have over 300 companies growing with us, transforming challenges into real results",
+  "companies_button": "Get to know our clients and success stories",
+
+  "work_with_us": "Work With Us",
+  "ethics": "Ethics",
+  "support": "Support",
+  "business_partner_portal": "Business Partnes Portal",
+  "documentations_central": "Documentations Central",
+  "free_demo": "Schedule a free demo",
+
+  "telephone": "Telephone",
+  "address": "Address"
 }

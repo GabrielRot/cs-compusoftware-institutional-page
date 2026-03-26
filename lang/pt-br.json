@@ -4,5 +4,90 @@
   "navbar_segments": "SEGMENTOS",
   "navbar_customers": "CLIENTES",
   "navbar_partner_portal": "Portal do Parceiro",
-  "float_btn_contact_us": "Fale conosco"
+  "float_btn_contact_us": "Fale conosco",
+  "home_carousel_main_section_1": "Inteligência e produtividade para seu negócio",
+  "learn_more_about_cs": "Saiba mais sobre a CS",
+  "home_carousel_main_section_2": "Soluções integradas para todos os setores",
+  "explore_our_solutions": "Explore nossas soluções",
+  "home_carousel_main_section_3": "Transformando números em resultados reais",
+  "check_out_our_success_stories": "Confira nossos casos de sucessos",
+  "home_innovation_title": "Inovação que impulsiona o seu negócio",
+  "innovation": "Inovação",
+  "that_drive_your_business": "que impulsiona o seu negócio",
+  "innovation_text_part_0": "A",
+  "cs_compusoftware": "CS CompuSoftware",
+  "innovation_text_part_1": "é movida pela inovação em cada projeto.",
+  
+  "innovation_text_part_2_1": "Desenvolvemos",
+  "innovation_text_part_2_2": "soluções tecnológicas que transformam a gestão empresarial",
+  "innovation_text_part_2_3": "simplificando processos, aumentando a eficiência e potencializando resultados.",
+  
+  "innovation_text_part_3_1": "Com experiência em diferentes setores e portes de empresas, nossas ferramentas combinam",
+  "robustness": "robustez",
+  "security": "segurança",
+  "and": "e",
+  "flexibility": "flexibilidade",
+  "innovation_text_part_3_2": "adaptando-se ás necessadades de cada cliente",
+
+  "innovation_text_part_4": "Transformando desafios em oportunidades e tecnologia em desempenho",
+
+  "find_out_more": "Saiba mais",
+
+  "integrated_solutions": "Soluções integradas",
+  "for_all_sectors": "para todos os setores",
+  
+  "integrated_solutions_text_part_1_0": "O",
+  "cs_erp": "CS ERP",
+  "integrated_solutions_text_part_1_1": "é uma plataforma completa e integrada que centraliza a gestão dos negócios",
+  
+  "integrated_solutions_text_part_2_0": "Com",
+  "integrated_solutions_text_part_2_1": "aplicativos 100% conectados e recursos de automação e inteligência artificial,",
+  "integrated_solutions_text_part_2_2": "nossas soluções oferecem agilidade, precisão e eficiência na tomada de decisão",
+
+  "integrated_solutions_text_part_3_1": "Desenvolvidas com tecnologia de ponta, garantem",
+  "integrated_solutions_text_part_3_2": "segurança, escalabilidade e uma experiência de uso ágil e confiável,",
+  "integrated_solutions_text_part_3_3": "prontas para os desafios do mercado",
+
+  "discover_our_solutions": "Conheça nossas soluções",
+
+  "management_title_part_1_1": "Gestão inteligente para",
+  "management_title_part_1_2": "todos os setores",
+
+  "management_subtitle": "Atuamos em mais de 18 gestões, cobrindo desde o campo até a indústria",
+
+  "management_agro": "Agro",
+  "management_automotive": "Automotivo",
+  "management_financial": "Financeiro",
+  "management_supplier": "Gestão do Fornecedor",
+  "management_industrie": "Indústria",
+  "management_human_resources": "Recursos Humanos",
+  "explore_all_sectors": "Explorar todos os setores",
+
+  "technology_that_moves_markets": "Tecnologia que move mercados",
+  
+  "technology_1_title": "4,2% do PIB brasileiro",
+  "technology_1_subtitle": "Movimentados por empresas que utilizam o ERP CS. totalizando R$ 463 bilhões",
+
+  "technology_2_title": "15% da produção de etanol",
+  "technology_2_subtitle": "Além de 10% da produção de cana-de-açúcar e 8% da produção de ovos no Brasil, gerenciados pelo nosso ERP",
+
+  "technology_3_title": "20% das usinas em operação",
+  "technology_3_subtitle": "No Brasil, essas usinas utilizam o ERP CS para apoiar operações e otimizar processos",
+
+  "technology_4_title": "Inteligência artificial",
+  "technology_4_subtitle": "Recursos de IA aplicados para otimizar processos e apoiar decisões estratégicas",
+
+  "companies_title": "Empresas que confiam na nossa tecnologia",
+  "companies_subtitle": "São mais de 300 empresas crescendo com a gente, transformando desafios em resultados reais",
+  "companies_button": "Conheça nossos clientes e histórias de sucesso",
+
+  "work_with_us": "Trabalhe Conosco",
+  "ethics": "Ética",
+  "support": "Suporte",
+  "business_partner_portal": "Portal do Parceiro de Negócio",
+  "documentations_central": "Central de Documentação",
+  "free_demo": "Agende uma demonstração gratuita",
+
+  "telephone": "Telefone",
+  "address": "Endereço"
 }
