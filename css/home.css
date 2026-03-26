@@ -1,0 +1,627 @@
+.main-section {
+  /* height: 39rem; */
+  height: 96dvh;
+
+  .carousel {
+    height: 100%;
+
+    .content {
+      height: 100%;
+
+      .content-label {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding-left: 6rem;
+        color: #FFFFFF;
+
+        &:not(.f-white) {
+          color: var(--cs-primary-blue);
+        }
+        
+        font-weight: bold;
+        font-size: 32px;
+
+        span {
+          font-family: "PantonBlack", sans-serif !important;
+          width: 300px;
+        }
+      }
+
+      .content-button {
+        position: absolute;
+        top: 60%;
+        left: 6rem;
+        
+        button {
+          color: #FFFFFF !important;
+          border-radius: 12px;
+          font-size: 12px;
+          height: 10px;
+          transition: background-color .5s ease;
+          
+          &:hover {
+            background-color: var(--cs-primary-red-light);
+          }
+
+          &:active {
+            background-color: var(--cs-primary-red);
+            cursor: default;
+          }
+        }
+      }
+    }
+  }
+  
+  img {
+    width: 100%;
+    position: absolute;
+    height: 100%;
+    z-index: -1;
+  }
+}
+
+.innovation-section {
+  .innovation-container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    .innovation-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-transform: uppercase;
+      width: 100%;
+      font-weight: bold;
+      font-size: 32px;
+      padding-top: 50px;
+  
+      span {
+        font-family: 'PantonBlack', sans-serif !important;
+  
+        &:first-of-type {
+          color: var(--cs-primary-red);
+        }
+  
+        &:last-of-type {
+          color: var(--cs-primary-blue);
+        }
+      }
+    }
+
+    .innovation-content {
+      display: flex;
+      gap: 40px;
+      padding-left: 6rem;
+      padding-bottom: 60px;
+
+      .innovation-video-container {
+        iframe {
+          border-radius: 8px;
+        }
+      }
+
+      .innovation-description {
+        color: #2B2B2B;
+        font-size: 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+
+        .innovation-text-second-part {
+          max-width: 410px;
+        }
+
+        .innovation-text-third-part {
+          .innovation-text-third-part-subtext {
+            font-weight: 600;
+          }
+        }
+
+        .innovation-text-fourth-part {
+          font-weight: 600;
+        }
+
+        .innovation-find-out-more {
+          .innovation-find-out-more-btn.button {
+            height: 27px;
+            font-size: 11px;
+
+            &:hover {
+              background-color: var(--cs-primary-red-light);
+            }
+
+            &:active {
+              background-color: var(--cs-primary-red);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.integrated-solutions {
+  .integrated-solutions-container {
+    display: flex;
+    gap: 30px;
+    background-color: var(--cs-primary-blue);
+    min-height: 350px;
+    color: #FFFFFF;
+
+    .integrated-solutions-content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding-top: 2rem;
+      padding-left: 6rem;
+
+      .integrated-solutions-title {
+        text-transform: uppercase;
+        font-weight: 600;
+        font-size: 32px;
+
+        span {
+          font-family: 'PantonBlack', sans-serif !important;
+          
+          &:nth-of-type(1) {
+            color: var(--cs-primary-red);
+          }
+        }
+      }
+
+      .integrated-solutions-description {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        font-size: 14px;;
+
+        .integrated-solutions-text-part-1 {
+          [data-i18n="cs_erp"] {
+            font-weight: 600;
+          }
+        }
+
+        .integrated-solutions-text-part-2 {
+          [data-i18n="integrated_solutions_text_part_2_1"] {
+            font-weight: 600;
+          }
+        }
+
+        .integrated-solutions-text-part-3 {
+          [data-i18n="integrated_solutions_text_part_3_2"] {
+            font-weight: 600;
+          }
+        }
+      }
+
+      .integrated-solutions-button-container {
+        .integrated-solutions-button {
+          height: 30px;
+          border-radius: 16px;
+        }
+      }
+    }
+
+    .integrated-solutions-images {
+      transform: translateZ(0);
+      width: 40rem;
+      overflow: hidden;
+
+      .integrated-solutions-gradient-svg {
+        height: 350px;
+        position: fixed;
+        top: 0px;
+        left: 0px;
+      }
+
+      .integrated-solutions-svg {
+        position: fixed;
+        top: 62px;
+        left: -137px;
+        height: 18rem;
+      }
+
+      .phone-app-image-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        transform: translateZ(0);
+
+        img {
+          &:nth-of-type(1) {
+            height: 131px;
+            width: 58px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 101;
+          }
+
+          &:nth-of-type(2) {
+            height: 127px;
+            width: 54px;
+            border-radius: 3px;
+            position: fixed;
+            z-index: 100;
+            top: 2px;
+            left: 2px;
+          }
+        }
+      }
+
+      .integrated-solutions-cs-meu-rh-app {
+        margin-top: 6rem;
+      }
+
+      .integrated-solutions-cs-meu-agendamento-app {
+        margin-top: 6rem;
+        margin-left: 40px;
+      }
+
+      .integrated-solutions-cs-40-principal-home {
+        transform: translateZ(0);
+        position: fixed;
+        margin-top: 55px;
+        margin-left: 30px;
+
+        img {
+          &:nth-of-type(1) {
+            height: 180px;
+            width: 270px;
+            position: fixed;
+            left: 0;
+            top: 0;
+            z-index: 2;
+          }
+
+          &:nth-of-type(2) {
+            position: fixed;
+            top: 6px;
+            left: 27px;
+            height: 157px;
+            width: 216px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.management {
+  .management-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    /* background: url('../assets/img/br-4-x-20.png'); */
+
+    .management-header-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+
+      .management-title {
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 32px;
+
+        span {
+          font-family: 'PantonBlack' !important;
+
+          &:nth-of-type(1) {
+            color: var(--cs-primary-blue);
+          }
+
+          &:nth-of-type(2) {
+            color: var(--cs-primary-red);
+          }
+        }
+      }
+
+      .management-subtitle {
+        color: #2B2B2B;
+        font-weight: 400;
+        font-size: 15px;
+      }
+    }
+
+    .management-content-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;
+
+      .management-sector {
+        color: #FFFFFF;
+        background-size: cover !important;
+        border-radius: 8px;
+        transform: translateZ(0);
+
+        .gradient-background {
+          height: 90px;
+          width: 90px;
+          border-radius: 8px;
+          z-index: -1;
+          position: fixed;
+          top: 0;
+          left: 0;
+        }
+
+        &.agro-sector {
+          background: url('../assets/img/management-agro-sector.png');
+
+          .gradient-background {
+            background: linear-gradient(0deg, #009245 40%, rgba(255, 255, 255, 0.00) 100%);
+          }
+        }
+
+        &.automotive-sector {
+          background: url('../assets/img/management-automotive-sector.png');
+
+          .gradient-background {
+            background: linear-gradient(0deg, #F15A24 40%, rgba(255, 255, 255, 0.00) 100%);
+          }
+        }
+
+        &.financial-sector {
+          background: url('../assets/img/management-financial-sector.png');
+
+          .gradient-background {
+            background: linear-gradient(0deg, #93278F 40%, rgba(255, 255, 255, 0.00) 100%);
+          }
+        }
+
+        &.supplier-sector {
+          background: url('../assets/img/management-supplier-sector.png');
+
+          .gradient-background {
+            background: linear-gradient(0deg, #D0080F 40%, rgba(255, 255, 255, 0.00) 100%);
+          }
+        }
+
+        &.industrie-sector {
+          background: url('../assets/img/management-industrie-sector.png');
+
+          .gradient-background {
+            background: linear-gradient(0deg, #2E3192 40%, rgba(255, 255, 255, 0.00) 100%);
+          }
+        }
+
+        &.human-resources-sector {
+          background: url('../assets/img/management-human-resources-sector.png');
+
+          .gradient-background {
+            background: linear-gradient(0deg, #0071BC 40%, rgba(255, 255, 255, 0.00) 100%);
+          }
+        }
+
+        .management-sector-content {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          height: 90px;
+          width: 90px;
+
+          .management-sector-icon {
+            svg {
+              height: 32px;
+            }
+          }
+
+          .management-sector-label {
+            span {
+              display: flex;
+              font-family: 'PantonBlack' !important;
+              text-align: center;
+            }
+          }
+        }
+      }
+    }
+
+    .management-button-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .management-button {
+        height: 30px;
+        font-size: 12px;
+        border-radius: 16px;
+
+        &:hover {
+          background-color: var(--cs-primary-red-light);
+        }
+
+        &:active {
+          background-color: var(--cs-primary-red);
+        }
+      }
+    }
+  }
+}
+
+.technology {
+  .technology-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    background-color: #C50810;
+    color: #FFFFFF;
+    padding-top: 36px;
+    padding-bottom: 36px;
+
+    .technology-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .technology-title {
+        font-size: 28px;
+        text-transform: uppercase;
+        
+        span {
+          font-family: 'PantonBlack';
+        }
+      }
+    }
+
+    .technology-contents {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+
+      .technology-content {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+        width: 183px;
+
+        .technology-icon {
+          img {
+            width: 75px;
+          }
+        }
+
+        .technology-description {
+          display: inline-flex;
+          flex-direction: column;
+          gap: 3px;
+
+          .technology-description-title {
+            span {
+              font-family: 'PantonBlack';
+              font: 14px;
+              white-space: nowrap;
+            }
+          }
+
+          .technology-description-subtitle {
+            font-size: 12px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.companies {
+  .companies-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+    padding-top: 45px;
+    padding-bottom: 45px;
+
+    .companies-description {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 30px;
+
+      .companies-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 6px;
+
+        .companies-title {
+          span {
+            font-family: 'PantonBlack';
+            color: var(--cs-primary-blue);
+            font-size: 28px;
+            text-transform: uppercase;
+          }
+        }
+
+        .companies-subtitle {
+          color: #2B2B2B;
+          font-size: 12px;
+        }
+      }
+
+      .companies-button {
+        button {
+          height: 24px;
+          border-radius: 16px;
+          font-size: 11px;
+
+          &:hover {
+            background-color: var(--cs-primary-red-light);
+          }
+
+          &:active {
+            background-color: var(--cs-primary-red-dark);
+          }
+        }
+      }
+    }
+
+    .companies-carousel-container {
+      overflow: hidden;
+      width: 100%;
+      
+      .companies-carousel {
+        display: flex;
+        align-items: center;
+        width: max-content;
+
+        gap: 52px;
+        animation: carousel-scroll 20s ease-in-out infinite;
+
+        padding-left: 52px;
+  
+        img, svg {
+          width: 130px;
+        }
+      }
+    }
+  }
+}
+
+@keyframes carousel-scroll {
+ 0% { transform: translateX(0); }
+  4% { transform: translateX(0); }
+
+  10% { transform: translateX(-6%); }
+  14% { transform: translateX(-6%); }
+
+  20% { transform: translateX(-12%); }
+  24% { transform: translateX(-12%); }
+
+  30% { transform: translateX(-18%); }
+  34% { transform: translateX(-18%); }
+
+  40% { transform: translateX(-24%); }
+  44% { transform: translateX(-24%); }
+
+  50% { transform: translateX(-30%); }
+  54% { transform: translateX(-30%); }
+
+  60% { transform: translateX(-36%); }
+  64% { transform: translateX(-36%); }
+
+  70% { transform: translateX(-42%); }
+  74% { transform: translateX(-42%); }
+
+  80% { transform: translateX(-48%); }
+  84% { transform: translateX(-48%); }
+
+  92% { transform: translateX(-50%); }
+
+  /* pausa final curtinha */
+  100% { transform: translateX(-50%); }
+}

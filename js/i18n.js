@@ -12,7 +12,7 @@ async function loadLanguage(lang) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  const savedLang = localStorage.getItem("lang") || "en-us";
+  const savedLang = localStorage.getItem("lang") || "pt-br";
 
   loadLanguage(savedLang);
 });
